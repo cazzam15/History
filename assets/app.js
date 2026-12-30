@@ -603,7 +603,7 @@ $('note-download').addEventListener('click',()=>{
 });
 
 // ---------------- Shop ----------------
-const TAG='cazza09-21';
+const TAG='carobuilds04-21';
 const SHOP=[
   ['Revision guides',[
     ['Higher History revision guide','Covers the SQA course with exam advice','higher+history+revision+guide+sqa'],
